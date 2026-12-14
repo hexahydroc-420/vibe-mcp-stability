@@ -1,0 +1,96 @@
+{
+  "name": "vibe-mcp-stability",
+  "version": "0.3.6-r3.1",
+  "type": "module",
+  "description": "Unofficial Vibe MCP stability fork with resilient relay connections and conservative replay.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "vibe-mcp-stability": "./dist/cli.js",
+    "vibe-browser-stability": "./dist/browser-main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "test": "npm run build && npm run test:ci",
+    "test:ci": "npm run test:e2e:relay-race && npm run test:e2e:relay-roundtrip && npm run test:e2e:relay-heartbeat-pong && npm run test:e2e:relay-version-handshake && npm run test:e2e:cli-relay && npm run test:e2e:cli-autospawn && npm run test:e2e:http && npm run test:e2e:uuid-only-auth && npm run test:e2e:remote-lifecycle && npm run test:e2e:tool-annotations && npm run test:e2e:tools-list-budget && npm run test:e2e:browser-cli && npm run test:e2e:devtools-flag && npm run test:stability",
+    "test:e2e:tool-annotations": "node scripts/e2e-tool-annotations.mjs",
+    "test:e2e:tools-list-budget": "node scripts/e2e-tools-list-startup-budget.mjs",
+    "test:e2e:browser-cli": "node scripts/e2e-browser-cli.mjs",
+    "test:e2e:cli-relay": "node scripts/e2e-cli-relay.mjs",
+    "test:e2e:cli-autospawn": "node scripts/e2e-cli-autospawn.mjs",
+    "test:e2e:http": "node scripts/e2e-http-streamable.mjs",
+    "test:e2e:uuid-only-auth": "node scripts/e2e-uuid-only-auth.mjs",
+    "test:e2e:remote-lifecycle": "node scripts/e2e-remote-lifecycle.mjs",
+    "test:e2e:devtools-flag": "node scripts/e2e-devtools-flag.mjs",
+    "test:e2e:relay-race": "node scripts/e2e-relay-fake-extension-race.mjs",
+    "test:e2e:relay-roundtrip": "node scripts/e2e-relay-roundtrip.mjs",
+    "test:e2e:relay-heartbeat-pong": "node scripts/e2e-relay-heartbeat-pong.mjs",
+    "test:e2e:relay-version-handshake": "node scripts/e2e-relay-version-handshake.mjs",
+    "test:stability": "node --test scripts/stability.test.mjs scripts/stability-relay.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "browser-automation",
+    "chrome-automation",
+    "web-automation",
+    "ai-agent",
+    "ai-browser",
+    "multi-agent",
+    "claude-desktop",
+    "cursor",
+    "windsurf",
+    "vscode-copilot",
+    "opencode",
+    "playwright-alternative",
+    "puppeteer-alternative",
+    "browser-mcp",
+    "web-scraping",
+    "vibe",
+    "vibebrowser",
+    "remote-browser",
+    "logged-in-browser",
+    "chrome-extension",
+    "browser-control",
+    "claude",
+    "mcp-browser",
+    "real-browser",
+    "chrome-devtools-mcp-alternative"
+  ],
+  "author": "Vibe Technologies",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hexahydroc-420/vibe-mcp-stability.git"
+  },
+  "homepage": "https://github.com/hexahydroc-420/vibe-mcp-stability",
+  "bugs": {
+    "url": "https://github.com/hexahydroc-420/vibe-mcp-stability/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "commander": "^12.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/ws": "^8.5.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "dist",
+    "README.ja.md"
+  ],
+  "private": true
+}

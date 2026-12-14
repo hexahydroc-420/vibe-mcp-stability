@@ -1,0 +1,10 @@
+Vibe MCP Stability (unofficial fork)
+Derived from Vibe Technologies' Vibe MCP, v0.3.6,
+https://github.com/VibeTechnologies/vibe-mcp
+Upstream commit 12350353a213ef526396a2a88e57335fd5d1226f.
+Upstream software is licensed under Apache License 2.0.
+Original authorship and license retained. This distribution has been modified.
+Modified files and behavior are documented in CHANGELOG.md.
+No affiliation with or endorsement by Vibe Technologies is claimed.
+The official browser extension and hosted relay are not distributed here.
+
